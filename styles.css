@@ -30,7 +30,7 @@ button:focus-visible,input:focus-visible,.periodic-scroller:focus-visible{outlin
 .fblock-label{font-size:10px;color:#9b887a;align-self:center}
 .legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:11px;color:#536878;margin-top:11px;align-items:center}
 .legend span{display:flex;gap:5px;align-items:center}.legend-muted{color:#8798a5}
-.swatch{width:10px;height:10px;border-radius:2px;display:inline-block}.swatch.nonmetal{background:#5d748b}.swatch.metal{background:#ac6346}.swatch.noble{background:#247f8d}.swatch.metalloid{background:#657f8c}
+.swatch{width:10px;height:10px;border-radius:2px;display:inline-block}.swatch.nonmetal{background:#5d748b}.swatch.metal{background:#ac6346}.swatch.noble{background:#247f8d}.swatch.metalloid{background:#6f7d3c}
 .inspector{position:sticky;top:12px;background:#fff;border:1px solid #dfe7ed;border-radius:14px;padding:13px;min-width:0}
 .inspector-header{display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:12px;margin-bottom:12px}
 .card-status{font-size:10px;font-weight:700;border-radius:99px;padding:4px 8px;background:#e6f3ec;color:#307451;text-align:right}

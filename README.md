@@ -37,7 +37,7 @@ Doğada bulunmayan yapay elementlerde (Z ≥ 95) "evrende / Dünya'da" bölümle
 
 ## Renk ve gösterim
 
-Mat mavi-gri **ametal**, kiremit tonları **metal**, petrol mavisi **soygaz**, ametale yakın soluk mavi-gri **yarımetal** kategorisini gösterir.
+Mat mavi-gri **ametal**, kiremit tonları **metal**, petrol mavisi **soygaz**, zeytin yeşili **yarımetal** kategorisini gösterir.
 
 Kart üstü koyu, gövdesi açıktır; atom numarası başlığın sağ üstünde bulunur. İç kabuktaki elektronlar silik, dış kabuktakiler belirgindir. Hidrojen ve helyum iki yuvalı; yaygın sekizli gösterim diğer elementlerde **solda dört + sağda dört** yuvalıdır.
 

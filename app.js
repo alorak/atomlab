@@ -157,7 +157,7 @@ for (const symbol of CARD_ORDER) {
 }
 
 const palette = {
-  nonmetal:["#5d748b","#edf3f8","#d7e3ef"], metalloid:["#657f8c","#edf5f7","#dce8ed"],
+  nonmetal:["#5d748b","#edf3f8","#d7e3ef"], metalloid:["#6f7d3c","#f4f6e9","#e2e8c8"],
   noble:["#247f8d","#eaf6f7","#c5e9eb"], alkali:["#ac6346","#fef1e9","#f4dac9"],
   alkaline:["#a4744a","#fcf3e7","#efdfca"], post:["#956c5a","#fbf1ec","#ecd9cf"],
   transition:["#915f4f","#faefea","#ecd8d0"], dblock:["#9b715b","#faf0e9","#ead9cd"],
@@ -165,8 +165,8 @@ const palette = {
 };
 function family(z) {
   if ([2,10,18,36,54,86,118].includes(z)) return "noble";
-  if ([5,14,32,33,51,52].includes(z)) return "metalloid";
-  if ([1,6,7,8,9,15,16,17,34,35,53,85,117].includes(z)) return "nonmetal";
+  if ([5,14,32,33,51,52,85,117].includes(z)) return "metalloid";
+  if ([1,6,7,8,9,15,16,17,34,35,53].includes(z)) return "nonmetal";
   if ([3,11,19,37,55,87].includes(z)) return "alkali";
   if ([4,12,20,38,56,88].includes(z)) return "alkaline";
   if (z>=57 && z<=71) return "lanth";
@@ -174,6 +174,11 @@ function family(z) {
   if ([13,31,49,50,81,82,83,84,113,114,115,116].includes(z)) return "post";
   if ([30,48,80,112].includes(z)) return "dblock";
   return "transition";
+}
+// d- and f-block atoms do not fill an outer octet, so their cards draw only the
+// real outer-shell electrons instead of eight slots with empty ones.
+function showsOctetSlots(z) {
+  return !["transition","dblock","lanth","act"].includes(family(z));
 }
 function varsFor(z) {
   const p=palette[family(z)];
@@ -307,7 +312,10 @@ function shellSvg(e,info,color){
     return `<circle cx="${center}" cy="${center}" r="${r.toFixed(2)}" stroke="#9db1bf" stroke-width="1" stroke-dasharray="3 4" fill="none" opacity=".68"/>${pts}`;
   }).join("");
   const outerCount=shells.at(-1);
-  const positions=e.z<=2?[[-outer,0],[outer,0]]:outerCount<=8?[
+  const positions=e.z<=2?[[-outer,0],[outer,0]]:!showsOctetSlots(e.z)?Array.from({length:outerCount},(_,i)=>[
+    outer*Math.cos(Math.PI+i*2*Math.PI/outerCount),
+    outer*Math.sin(Math.PI+i*2*Math.PI/outerCount)
+  ]):outerCount<=8?[
     [-63,-63],[-84,-29],[-84,29],[-63,63],
     [63,-63],[84,-29],[84,29],[63,63]
   ]:Array.from({length:outerCount},(_,i)=>[
@@ -345,7 +353,8 @@ function renderAtom(){
   document.getElementById("detail-type").textContent=type;
   let message=virtual?"Bu element fiziksel kart setinde yoktur. Soluk kartı yalnızca dijital inceleme için oluşturuldu.":"Bu element fiziksel Atom Laboratuvarı kart setinde bulunuyor.";
   if(["He","Ne","Ar"].includes(selected))message+=" Soygaz olduğu için temel oyunda bağ oluşturmayan örnek olarak kullanılır.";
-  if(["Fe","Cu","Zn"].includes(selected))message+=" Bağlanma ve iyon yükleri yalnızca dış kabuk yuvalarıyla açıklanamaz.";
+  if(!showsOctetSlots(e.z))message+=" Kartta yalnızca en dış kabuktaki elektronlar gösterilir; bu atomlar sekizliyi tamamlamaya çalışmaz, bağlanma ve iyon yükleri yalnızca dış kabukla açıklanamaz.";
+  if(["At","Ts"].includes(selected))message+=" Sınıfı tartışmalıdır: bazı tablolar ametal, bazıları yarımetal olarak gösterir.";
   if(e.z>=104)message+=" Ağır elementlerin bazı elektron dağılımları kuramsal tahminlere dayanır.";
   document.getElementById("detail-description").textContent=message;
   const color=palette[family(e.z)][0];

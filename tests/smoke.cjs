@@ -5,7 +5,7 @@ const root = path.resolve(__dirname,"..");
 const src = fs.readFileSync(path.join(root,"app.js"),"utf8");
 const html = fs.readFileSync(path.join(root,"index.html"),"utf8");
 const css = fs.readFileSync(path.join(root,"styles.css"),"utf8");
-const noInit = src.replace(/init\(\);\s*$/,"return {CARD_INFO,CARD_ORDER,mainRows,elements,bySymbol,ACTIVE,groupOf,categoryLabel,shellInfo,shellSvg,buildPeriodic,renderAtom};");
+const noInit = src.replace(/init\(\);\s*$/,"return {CARD_INFO,CARD_ORDER,mainRows,elements,bySymbol,ACTIVE,groupOf,categoryLabel,shellInfo,shellSvg,buildPeriodic,renderAtom,showsOctetSlots};");
 assert.notEqual(noInit,src,"init() should be present");
 const api = new Function(noInit)();
 
@@ -25,7 +25,8 @@ for(let z=1;z<=118;z++){
   assert.ok(svg.includes(info.shells.join("–")),"missing shell label "+z);
   if(z>2 && info.shells.at(-1)<=8){
     const outerDotCount=(svg.match(/stroke-width="2.3"/g)||[]).length;
-    assert.equal(outerDotCount,8,"expected 8 valence slots "+z);
+    if(api.showsOctetSlots(z))assert.equal(outerDotCount,8,"expected 8 valence slots "+z);
+    else assert.equal(outerDotCount,info.shells.at(-1),"d/f-block shows only real outer electrons "+z);
   }
 }
 for(const [sym,expected] of [["H","1"],["He","2"],["O","2,6"],["Si","2,8,4"],["Ge","2,8,18,4"],["Fe","2,8,14,2"],["Cu","2,8,18,1"],["Zn","2,8,18,2"]]){
