@@ -7,7 +7,7 @@
 window.ATOMLAB_ORIGIN_SOURCES={
   bb:{label:"Büyük Patlama",color:"#2a78d6",note:"Evrenin ilk dakikalarında oluştu."},
   cosmic:{label:"Kozmik ışınlar",color:"#e87ba4",note:"Uzaydaki hızlı parçacıklar ağır çekirdekleri parçalayarak üretti."},
-  lowmass:{label:"Ölen küçük kütleli yıldızlar",color:"#eda100",note:"Güneş benzeri yıldızlar yaşlanıp dev olduklarında yavaş nötron yakalamayla üretti."},
+  lowmass:{label:"Ölen küçük kütleli yıldızlar",color:"#eda100",note:"Güneş benzeri yıldızlar yaşlanıp dev olduklarında üretti: karbon ve azot gibi hafif elementleri füzyonla, stronsiyum ve baryum gibi ağır elementleri yavaş nötron yakalamayla."},
   massive:{label:"Patlayan büyük kütleli yıldızlar",color:"#1baf7a",note:"Büyük kütleli yıldızların içinde ve süpernova patlamalarında oluştu."},
   wd:{label:"Patlayan beyaz cüceler",color:"#eb6834",note:"Beyaz cüce yıldızların termonükleer patlamalarında (Tip Ia süpernova) oluştu."},
   neutron:{label:"Nötron yıldızı çarpışmaları",color:"#6250d6",note:"Hızlı nötron yakalama (r-süreci) ile oluştu; bir kısmı nadir süpernova türlerinden de gelebilir."},

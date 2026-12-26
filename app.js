@@ -272,8 +272,8 @@ function filterPeriodic(){
   });
 }
 
-// On narrow screens the detail dialog replaces scrolling down to the inspector.
-function selectElement(symbol,{details=window.innerWidth<=790}={}){
+// Below 1100px the inspector sits under the table, so the detail dialog replaces scrolling down to it.
+function selectElement(symbol,{details=window.innerWidth<=1100}={}){
   if(!bySymbol[symbol])return;
   selected=symbol;
   renderAtom();

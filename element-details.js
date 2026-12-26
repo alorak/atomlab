@@ -148,7 +148,7 @@ window.ATOMLAB_ELEMENT_DETAILS={
   earth:"Volkan çevrelerinde saf kükürt yatakları oluşturur. Pirit, galen ve alçıtaşı gibi minerallerde bulunur.",
   forms:"Doğada saf hâlde (sarı kristaller) de bulunabilen az sayıdaki ametalden biridir. Bileşik hâlinde sülfür ve sülfat minerallerinde yer alır.",
   partners:[[["Fe"],"Pirit (FeS₂): 'aptal altını'"],[["Zn"],"Sfalerit (ZnS): çinko cevheri"],[["Ca","O"],"Alçıtaşı (kalsiyum sülfat)"],[["H"],"Hidrojen sülfür (H₂S): çürük yumurta kokusu"]],
-  life:"Bazı amino asitlerin yapısında bulunur. Sülfürik asit dünyada en çok üretilen kimyasallardan biridir; araç lastiklerinin dayanıklı hâle getirilmesinde kullanılır.",
+  life:"Bazı amino asitlerin yapısında bulunur. Kükürt, araç lastiklerinin kauçuğunu dayanıklı hâle getirmek (vulkanizasyon) için kullanılır; sülfürik asit dünyada en çok üretilen kimyasallardan biridir.",
   fact:"Saf kükürt kokusuzdur; 'kükürt kokusu' denen koku aslında H₂S gibi bileşiklerinden gelir."
  },
  Cl:{
@@ -199,7 +199,7 @@ window.ATOMLAB_ELEMENT_DETAILS={
  },
  Fe:{
   mass:"55,845",phase:"Katı",
-  universe:"Büyük kütleli yıldızların çekirdeğinde füzyonun son aşamasında ve süpernova patlamalarında oluşur. Yıldızın çekirdeği demire dönüşünce enerji üretimi durur ve yıldız çöker. Demir göktaşları neredeyse saf demir-nikeldir.",
+  universe:"Güneş Sistemi'ndeki demirin büyük kısmı beyaz cüce yıldızların patlamasında (Tip Ia süpernova) oluştu; geri kalanı büyük kütleli yıldızlardan ve onların süpernova patlamalarından geldi. Büyük kütleli bir yıldızın çekirdeği demire dönüşünce enerji üretimi durur ve yıldız çöker. Demir göktaşları neredeyse saf demir-nikeldir.",
   earth:"Dünya kütlesinin yaklaşık üçte biri demirdir; çekirdek çoğunlukla demir ve nikelden oluşur. Yer kabuğunda en bol dördüncü elementtir (yaklaşık %5). Mars'ın kırmızı rengi demir oksitlerden gelir.",
   forms:"Göktaşları dışında saf hâlde nadirdir; Fe²⁺ veya Fe³⁺ olarak oksit, sülfür ve karbonat minerallerinde yer alır.",
   partners:[[["O"],"Hematit (Fe₂O₃), manyetit (Fe₃O₄) ve pas"],[["S"],"Pirit (FeS₂)"],[["C","O"],"Siderit (FeCO₃)"],[["Ni"],"Demir göktaşları ve Dünya'nın çekirdeği"]],
@@ -544,7 +544,7 @@ Object.assign(window.ATOMLAB_ELEMENT_DETAILS,{
  },
  Eu:{
   mass:"151,96",phase:"Katı",universe:R_PROCESS,
-  earth:"En az bulunan lantanitlerdendir; monazit ve bastnazit minerallerinde bulunur.",
+  earth:"Yer kabuğunda az bulunur; monazit ve bastnazit minerallerinde diğer lantanitlerle birlikte yer alır.",
   forms:LANTH_FORMS,partners:LANTH_PARTNERS,
   life:"Ekranlarda ve lambalarda kırmızı ve mavi fosforlar; banknotlarda UV ışık altında parlayan güvenlik işaretleri.",
   fact:"Adını Avrupa kıtasından alır."
@@ -773,7 +773,7 @@ Object.assign(window.ATOMLAB_ELEMENT_DETAILS,{
   forms:"Kullanılanların neredeyse tamamı nükleer reaktörlerde üretilir.",
   partners:[[["U"],"Uranyum cevherinde eser miktarda"]],
   life:"Nötron dedektörleri ve uzay araçları için plütonyum-238 üretiminde ham madde.",
-  fact:"Uranyumdan sonra keşfedilen ilk elementtir (1940). Uranüs'ten sonraki gezegen Neptün'ün adını taşır."
+  fact:"Uranyumdan ağır (uranyum ötesi) elementlerin ilk keşfedilenidir (1940). Uranüs'ten sonraki gezegen Neptün'ün adını taşır."
  },
  Pu:{
   mass:"[244]",phase:"Katı",
@@ -799,7 +799,7 @@ Object.assign(window.ATOMLAB_ELEMENT_DETAILS,{
  Bk:{
   mass:"[247]",phase:"Katı",
   made:"Doğada bulunmaz. İlk kez 1949'da Berkeley'de amerikyumun helyum çekirdekleriyle bombardımanıyla üretildi.",
-  life:"Yalnızca araştırmada; daha ağır elementlerin (örneğin tennesin) üretiminde hedef malzeme olarak kullanıldı.",
+  life:"Yalnızca araştırmada; daha ağır elementlerin (örneğin tennessin) üretiminde hedef malzeme olarak kullanıldı.",
   fact:"Adını, keşfedildiği Berkeley şehrinden alır."
  },
  Cf:{

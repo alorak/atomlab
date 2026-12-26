@@ -153,3 +153,12 @@ body:has(.element-dialog[open]){overflow:hidden}
 .origin-summary b{display:block;font-size:12px;color:#263b4b}
 .origin-summary p{font-size:10px;color:#8597a3;margin:7px 0 0}
 @media(max-width:470px){.color-mode{margin-left:0;align-self:flex-start}}
+
+
+/* Tablet and narrow layouts: the toolbar wraps instead of widening the page, and the
+   18-column table fits without sideways scrolling from about 800px up. */
+.toolbar{flex-wrap:wrap}
+.periodic-grid{min-width:771px;grid-template-columns:repeat(18,minmax(40px,1fr))}
+@media(max-width:1180px){.workspace{grid-template-columns:minmax(0,1fr) 275px;gap:10px}.atom-card{--card-width:230px;height:267px}.inspector{padding:11px}.periodic-grid{min-width:753px;grid-template-columns:repeat(18,minmax(39px,1fr))}}
+@media(max-width:1100px){.workspace{grid-template-columns:1fr}.inspector{position:static;max-width:450px;width:100%;justify-self:center}.periodic-scroller{padding:8px}}
+@media(max-width:470px){.periodic-grid{min-width:790px;grid-template-columns:repeat(18,minmax(40px,1fr))}}
